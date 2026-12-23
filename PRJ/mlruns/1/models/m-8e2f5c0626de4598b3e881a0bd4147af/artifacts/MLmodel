@@ -1,0 +1,23 @@
+artifact_path: /home/ahmed/Desktop/BUA/data analysis lab/PRJ/notebooks/mlruns/1/models/m-8e2f5c0626de4598b3e881a0bd4147af/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.14.10
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.10.0
+    skops_trusted_types: null
+mlflow_version: 3.19.0
+model_id: m-8e2f5c0626de4598b3e881a0bd4147af
+model_size_bytes: 4918511
+model_uuid: m-8e2f5c0626de4598b3e881a0bd4147af
+prompts: null
+run_id: 58ab3d2ff603418099b181621c4b0062
+utc_time_created: '2026-12-23 18:05:15.751145'
